@@ -1,0 +1,39 @@
+# Ignore everything by default
+*
+
+# Keep this .gitignore file
+!.gitignore
+
+# Unignore part directories so Git can evaluate files inside them
+!/part-0/
+!/part-1/
+!/part-2/
+
+# Part 0 — specific files
+!/part-0/exercise-0.4.md
+!/part-0/exercise-0.5.md
+!/part-0/exercise-0.6.md
+
+# Part 1 — unignore directories then contents
+!/part-1/anecdotes/
+!/part-1/anecdotes/src/
+!/part-1/anecdotes/src/*
+
+!/part-1/courseinfo/
+!/part-1/courseinfo/src/
+!/part-1/courseinfo/src/*
+
+!/part-1/unicafe/
+!/part-1/unicafe/src/
+!/part-1/unicafe/src/*
+
+# Part 2 — unignore directories then contents
+!/part-2/notes/
+!/part-2/notes/src/
+!/part-2/notes/src/*
+!/part-2/notes/db.json
+
+!/part-2/phonebook/
+!/part-2/phonebook/src/
+!/part-2/phonebook/src/*
+!/part-2/phonebook/db.json
