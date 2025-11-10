@@ -30,10 +30,12 @@
 # Part 2 — unignore directories then contents
 !/part-2/notes/
 !/part-2/notes/src/
+!/part-2/notes/src/components/*
 !/part-2/notes/src/*
 !/part-2/notes/db.json
 
 !/part-2/phonebook/
 !/part-2/phonebook/src/
+!/part-2/phonebook/src/components/*
 !/part-2/phonebook/src/*
 !/part-2/phonebook/db.json

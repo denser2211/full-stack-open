@@ -21,7 +21,7 @@ Markdown files contain explanations, diagrams (e.g., Mermaid.js), and code snipp
 ### Core Course
 
 - [x] ~~Part 0: Fundamentals of Web Apps~~
-- [ ] Part 1: Introduction to React
+- [x] ~~Part 1: Introduction to React~~
 - [ ] Part 2: Communicating with Server
 - [ ] Part 3: Programming a Server with NodeJS & Express
 - [ ] Part 4: Testing Express Servers, User Administration
